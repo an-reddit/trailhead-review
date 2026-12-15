@@ -17,7 +17,7 @@ export const post = {
   tag: 'Photo',
   title: 'Caught the first ferry to Bowen. It looked like another planet.',
   body: 'Left Horseshoe Bay just before sunrise. The fog cleared for maybe thirty seconds, just long enough to take this.',
-  image: '/bowen-ferry.webp',
+  image: `${import.meta.env.BASE_URL}bowen-ferry.webp`,
   imageAlt: 'A white passenger ferry crosses misty blue water between dark forested mountains at dawn.',
   score: 128,
 }
