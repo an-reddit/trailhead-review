@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+
+  --color-page: #f3f4ee;
+  --color-surface: #fffefa;
+  --color-text: #1e2c25;
+  --color-muted: #526258;
+  --color-border: #dce2d7;
+  --color-focus: #a75731;
+  --color-header: #172c24;
+  --color-on-header: #f7f7ed;
+  --color-on-header-muted: #e5eddd;
+  --color-control: #edf2e9;
+  --color-control-hover: #e3ebde;
+  --color-input: #fdfefa;
+  --color-input-border: #a7b4a7;
+  --color-action-bg: #234b38;
+  --color-action-text: #fff;
+  --color-disabled-bg: #e3e8df;
+  --color-accent-soft-bg: #e6edda;
+  --color-accent-soft-text: #234b38;
+  --color-vote-up-bg: #dce9cb;
+  --color-vote-up-text: #1a4c32;
+  --color-vote-down-bg: #e1e7f0;
+  --color-vote-down-text: #3c4a75;
+
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --text-label: 0.85rem;
+  --text-meta: 0.77rem;
+
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-7: 1.75rem;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --color-page: #111a16;
+    --color-surface: #1a2821;
+    --color-text: #edf4ec;
+    --color-muted: #b5c6b9;
+    --color-border: #3d5146;
+    --color-focus: #f2a474;
+    --color-header: #0f1b15;
+    --color-control: #293b31;
+    --color-control-hover: #354b3e;
+    --color-input: #16231c;
+    --color-input-border: #708779;
+    --color-action-bg: #b8d8a7;
+    --color-disabled-bg: #2f4037;
+    --color-accent-soft-bg: #314a37;
+    --color-accent-soft-text: #d4e7be;
+    --color-vote-up-bg: #365744;
+    --color-vote-up-text: #d6f3ce;
+    --color-vote-down-bg: #35465e;
+    --color-vote-down-text: #dce9ff;
+  }
+}
