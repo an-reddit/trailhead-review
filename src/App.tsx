@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { CommentTree } from './CommentTree'
 import { Icon } from './Icon'
+import { CreditBar } from './components/CreditBar'
 import { post, relatedPosts, seedComments } from './data'
 import type { CommentData } from './data'
 
@@ -94,17 +95,7 @@ export function App() {
         <div className="layout">
           <div className="main-column">
             <article className="card post" id="post" tabIndex={-1} aria-labelledby="post-title">
-              <div className="credit post-credit">
-                <span className="avatar avatar--community" aria-hidden="true"><Icon name="mountain" /></span>
-                <div>
-                  <a className="credit-author" href="#community">{post.community}</a>
-                  <div className="credit-detail">
-                    <span>u/{post.author}</span>
-                    <span className="credit-dot" aria-hidden="true">·</span>
-                    <span className="credit-time">{post.time}</span>
-                  </div>
-                </div>
-              </div>
+              <CreditBar variant="post" {...post} />
               <h1 id="post-title">{post.title}</h1>
               <span className="tag">{post.tag}</span>
               <p className="post-copy">{post.body}</p>
