@@ -15,6 +15,17 @@ Open [http://127.0.0.1:5173](http://127.0.0.1:5173). Votes and new comments live
 
 Run `npm run check` for TypeScript checking or `npm run build` for a production build.
 
+## Run the tests
+
+After `npm ci`, install Playwright's Chromium browser once for the installed Playwright version, then run the full suite:
+
+```sh
+npm run test:install
+npm test
+```
+
+`npm run test:unit` runs the component tests in `tests/components`. `npm run test:e2e` runs the browser tests in `tests/e2e` and starts its own local server.
+
 ## Source map
 
 | File | Responsibility |
