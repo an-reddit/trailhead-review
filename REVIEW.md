@@ -11,6 +11,16 @@ You can clone the [public repository](https://github.com/an-reddit/trailhead-rev
 
 Use the [local setup instructions](README.md#run-locally) and explore the code around each change as you would during a normal review. Check out each pull request's branch to try its behavior. The seeded discussion includes replies several levels deep.
 
+Run the tests from the repository root after checking out the branch you want to review.
+
+```sh
+npm ci
+npm run test:install
+npm test
+```
+
+The Chromium setup is needed once per Playwright version. `npm test` runs the component and browser tests.
+
 Submit a complete review for each pull request. Leave inline comments on the specific lines you want to discuss, and write an overall assessment of whether the change meets its stated goal, fits the surrounding code, and is ready to merge. Ground your feedback in the diff and nearby code. Explain the impact of what you found, indicate which changes you would require before merging, and suggest a practical next step where appropriate. You can also call out design decisions you would keep or questions you would ask the author.
 
 The exercise is primarily a code review. If you want to demonstrate a small fix, fork the repository, create a new branch from the relevant review branch, and open a pull request from your fork with that upstream review branch as its base. You can also use that flow to submit review notes as a Markdown file if you prefer.
