@@ -22,7 +22,7 @@ function renderComments(comments: CommentData[], onReply: CommentTreeProps['onRe
       <div className="comment-actions">
         <span>{comment.score} points</span>
         <button type="button" onClick={() => onReply(comment)}>
-          <Icon name="reply" /> Reply
+          <Icon name="reply" size="lg" /> Reply
         </button>
       </div>
       {comment.replies.length > 0 && (

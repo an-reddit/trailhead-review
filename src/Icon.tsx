@@ -11,9 +11,14 @@ const paths = {
   tent: <><path d="m4 19 8-14 8 14H4Z" /><path d="m9 19 3-6 3 6" /></>,
 }
 
-export function Icon({ name }: { name: keyof typeof paths }) {
+type IconProps = {
+  name: keyof typeof paths
+  size?: 'sm' | 'md' | 'lg'
+}
+
+export function Icon({ name, size = 'md' }: IconProps) {
   return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    <svg className={`icon icon--${size}`} viewBox="0 0 24 24" fill="none" stroke="currentColor"
       strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {paths[name]}
     </svg>
