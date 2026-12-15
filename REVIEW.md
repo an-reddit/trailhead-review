@@ -1,9 +1,10 @@
 # Candidate brief
 
-You are reviewing two proposed changes to Trailhead. Each pull request starts from the same `main` branch and should be evaluated independently.
+You are reviewing three proposed changes to Trailhead. Each pull request starts from the same `main` branch and should be evaluated independently.
 
 1. **[Add comment thread collapsing](https://github.com/an-reddit/trailhead-review/pull/1).** Readers should be able to collapse and expand a thread at any depth.
 2. **[Extract post and comment components](https://github.com/an-reddit/trailhead-review/pull/2).** The refactor should introduce reusable boundaries for author credits and individual comments while preserving the page's behavior.
+3. **[Add theme foundations](https://github.com/an-reddit/trailhead-review/pull/3).** The change introduces shared color, typography, spacing, and icon tokens and adds light and dark themes.
 
 Preview the baseline on `main` in the [live Trailhead app](https://an-reddit.github.io/trailhead-review/).
 
